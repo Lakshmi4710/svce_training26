@@ -1,1 +1,32 @@
+<<<<<<< HEAD
 venv/
+=======
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables (secrets)
+.env
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Distribution / build files
+dist/
+build/
+*.egg-info/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+>>>>>>> upstream/main

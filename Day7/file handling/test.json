@@ -1,0 +1,30 @@
+[
+{
+"id": "TC_001",
+"title": "Verify login success",
+"preconditions": "Chrome Browser",
+"steps": "open-click-insert-check",
+"expected": "Login Success"
+},
+{
+"id": "TC_001",
+"title": "Verify login success",
+"preconditions": "Chrome Browser",
+"steps": "open-click-insert-check",
+"expected": "Login Success"
+},
+{
+"id": "TC_001",
+"title": "Verify login success",
+"preconditions": "Chrome Browser",
+"steps": "open-click-insert-check",
+"expected": "Login Success"
+},
+{
+"id": "TC_001",
+"title": "Verify login success",
+"preconditions": "Chrome Browser",
+"steps": "open-click-insert-check",
+"expected": "Login Success"
+}
+]
